@@ -7,12 +7,12 @@
 # print(students)
 
 # # разные типы данных в списке
-# data = ["Viktor", 28, 77.4, True, [1, 2, 3]]
+# data = ["Viktor", 28, 77.4, True, [1, 2, 3, 4]]
 
 # # обращение по индексу
 # print(data[0])
 # print(data[1])
-# print(data[-1])
+# print(data[-1][-1]) #последний элемент
 
 # # срезы списков
 # numbers = [10, 20, 30, 40, 50, 35, 25, 5]
@@ -81,3 +81,18 @@ print(nums_list2)
 # генератор с условием
 nums_list3 = [i for i in range(1, 21) if i % 2 == 0]
 print(nums_list3)
+
+
+# 
+words = ["изучаем", "пайтон", "и", "алгоритмы", "онлайн"]
+print(words)
+
+text = "-".join(words)
+print(text)
+text = "".join(words)
+print(text)
+text = "-".join(words)
+print(text)
+
+text = text.split("он")
+print(text)
