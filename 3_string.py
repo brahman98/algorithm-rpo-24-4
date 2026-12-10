@@ -37,7 +37,7 @@ print(text.find("js"))
 # print(text[len(text) - 1])
 
 # # экранированные последовательности
-# print("Hello\nWorld")
+print("Hello\nWorld")
 # print("Hello\tWorld")
 # print("Hello\r World")
 # print("Hello \"World")
